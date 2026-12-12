@@ -109,3 +109,5 @@ footer p { margin: 4px 0; }
   header.site nav, footer { display: none; }
   body { background: #fff; color: #000; }
 }
+
+details > summary { cursor: pointer; font-weight: 700; padding: 10px 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }

@@ -5,11 +5,11 @@ import { readFileSync, writeFileSync } from "node:fs";
 const SITE = "高爾夫球與個人成長";
 const TAGLINE = "從一顆小白球，練習誠實、專注與堅持";
 const BASE = "https://kuanyuhou.github.io/golf-personal-growth/";
-const OG_IMAGE = `${BASE}og-image.png?v=2`; // 原始設計在 og/og.html，1200×630
+const OG_IMAGE = `${BASE}og-image.png?v=3`; // 原始設計在 og/og.html，1200×630
 
 // nav: 導覽列文字；star: 重點頁（品格）
 const pages = [
-  { file: "index", nav: "首頁", title: SITE, desc: "高爾夫球入門、品格培養、心理訓練、禮儀、規則、裝備、健康與 2026 年賽事資訊的完整整理。" },
+  { file: "index", nav: "首頁", title: SITE, desc: "高爾夫球入門、品格培養、心理訓練、禮儀、規則、裝備、健康與 2027 年賽事資訊的完整整理。" },
   { file: "character", nav: "★ 品格培養", star: true, title: "高爾夫培養品格", desc: "高爾夫如何培養誠實、正直、尊重、責任感、自律、耐心與運動家精神，附職業球壇經典故事與家長指南。" },
   { file: "mental", nav: "心理訓練", title: "高爾夫心理訓練", desc: "擊球前例行程序、呼吸法、意象訓練、自我對話、壓力管理與每週心理訓練計畫。" },
   { file: "intro", nav: "高爾夫入門", title: "高爾夫入門與規則", desc: "高爾夫是什麼、基本規則、常見罰則，以及 14 支球桿上限的由來。" },
@@ -18,7 +18,7 @@ const pages = [
   { file: "equipment", nav: "球桿與球", title: "球桿與高爾夫球", desc: "木桿、混血桿、鐵桿、挖起桿、推桿、桿身與握把，以及高爾夫球的規格、結構與選擇。" },
   { file: "fitness", nav: "體能與營養", title: "熱身、營養與體能訓練", desc: "下場前的熱身、飲食補水、營養補充品，以及準備期的柔軟度、肌力與爆發力訓練。" },
   { file: "health", nav: "身心健康與防護", title: "身心益處、防曬與眼睛保護", desc: "高爾夫對身體、心理與社交的好處，以及防曬和眼睛保護的完整建議。" },
-  { file: "tours", nav: "2026 職業賽事", title: "2026 年職業賽事", desc: "2026 年 TPGA、TLPGA、LPGA、PGA Tour、DP World Tour 與亞洲巡迴賽的賽程與重點。" },
+  { file: "tours", nav: "2027 職業賽事", title: "2027 年職業賽事", desc: "2027 年 TPGA、TLPGA、LPGA、PGA Tour、DP World Tour 與亞洲巡迴賽的賽程與重點。" },
   { file: "courses", nav: "各國球場數量", title: "各國高爾夫球場數量", desc: "台灣、日本、韓國、美國、中國大陸、越南、泰國、英國、澳洲、紐西蘭與馬來西亞的球場數量比較。" },
   { file: "turf", nav: "草種與南部球場", title: "球場草種與南部球場", desc: "冷季草與暖季草、各區域常見草種，以及台灣南部各球場的果嶺草種整理。" },
 ];
